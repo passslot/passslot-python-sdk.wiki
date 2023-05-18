@@ -1,7 +1,11 @@
 # Home
 
-###  1. Welcome
+##  1. [Welcome](https://github.com/passslot/passslot-python-sdk/wiki#welcome-to-the-passslot-python-sdk-wiki)
+### 1.1. Welcome to the PassSlot Python SDK Wiki!
 
-### 2. How to start
 
-### 3. How to use
+## 2. [How to start](https://github.com/passslot/passslot-python-sdk/wiki/How-to-start%3F)
+### 2.1. PassSlot Python SDK Library with pip  
+### 2.2.  PassSlot Python SDK Library manually 
+
+## 3. How to use
