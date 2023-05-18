@@ -10,3 +10,4 @@
 
 
 ## 3. [How to use](https://github.com/passslot/passslot-python-sdk/wiki/How-to-use%3F)
+### 3.1. Basic knowledge
