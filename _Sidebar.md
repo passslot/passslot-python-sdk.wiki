@@ -1,7 +1,7 @@
 # Home
 
-## Welcome
+###  Welcome
 
-## How to start
+### How to start
 
-## How to use
+### How to use
