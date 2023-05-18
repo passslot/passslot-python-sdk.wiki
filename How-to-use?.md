@@ -1,4 +1,4 @@
-## Usage
+## Basic knowledge about PassSlot Python SDK Library
 
 The [example.py](https://github.com/passslot/passslot-python-sdk/blob/master/example.py) is a good place to start.
 The minimal you'll need to have is:
