@@ -1,1 +1,1 @@
-Welcome to the passslot-python-sdk wiki!
+Welcome to the PassSlot Python SDK Wiki!
