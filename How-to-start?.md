@@ -1,4 +1,3 @@
-# How to start?
 
 > You need to have the setuptools module installed. Try reading the setuptools documentation: [http://pypi.python.org/pypi/setuptools](http://pypi.python.org/pypi/setuptools)
 
