@@ -5,7 +5,7 @@
 
 ## 2. How to start
 ### 2.1. [PassSlot Python SDK Library with pip](https://github.com/passslot/passslot-python-sdk/wiki/PassSlot-Python-SDK-Library-with-pip)  
-### 2.2. [PassSlot Python SDK Library manually]() 
+### 2.2. [PassSlot Python SDK Library manually](https://github.com/passslot/passslot-python-sdk/wiki/PassSlot-Python-SDK-Library-manually) 
 
 
 ## 3. How to use
