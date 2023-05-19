@@ -4,4 +4,4 @@ If you develop in Python, this SDK is perfect. It makes the integration of Apple
 
 # Important note:
 
-In order to be able to use the Python PassSlot SDK, you need a PassSlot user account. You can create it free at the following link: [PassSlot](http://www.passslot.com/register?plan=FREE)******
+In order to be able to use the Python PassSlot SDK, you need a PassSlot user account. You can create it free at the following link: [PassSlot](http://www.passslot.com/register?plan=FREE)
