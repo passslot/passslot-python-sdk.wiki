@@ -11,3 +11,7 @@
 
 ## 3. [How to use](https://github.com/passslot/passslot-python-sdk/wiki/How-to-use%3F)
 ### 3.1. Basic knowledge
+### 3.2. Download a pass
+### 3.3. Sending a pass by email
+### 3.4. Updating a Pass
+
