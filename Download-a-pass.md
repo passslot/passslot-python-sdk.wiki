@@ -1,5 +1,3 @@
-## Download a pass:
-
 Downloading a pass refers to the process of fetching a created pass from the PassSlot API and storing it locally. The downloaded pass can be opened and viewed in appropriate applications.
 
 ```python
