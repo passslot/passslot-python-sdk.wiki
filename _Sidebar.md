@@ -1,6 +1,6 @@
 # Home
 
-##  1. [Welcome to the PassSlot Python SDK Wiki!](https://github.com/passslot/passslot-python-sdk/wiki/Welcome-to-the-PassSlot-Python-SDK-Wiki!)
+##  1. [Welcome to the PassSlot Python SDK Wiki!](https://github.com/passslot/passslot-python-sdk/wiki)
 
 
 ## 2. [How to start](https://github.com/passslot/passslot-python-sdk/wiki/How-to-start%3F)
