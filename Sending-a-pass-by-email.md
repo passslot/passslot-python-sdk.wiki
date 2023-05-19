@@ -1,5 +1,3 @@
-## Sending a pass by email:
-
 Emailing a Passport refers to the process of sending a created Passport to an email address to allow the recipient to access and use the Passport.
 
 ```python
